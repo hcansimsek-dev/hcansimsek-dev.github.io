@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trackio — Support / Destek</title>
+<style>
+  :root { --bg:#F4F6FA; --card:#FFFFFF; --text:#161922; --muted:#5E6675; --accent:#007AFF; --border:#E4E8F0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161B22; --card:#1F2630; --text:#F0F4F8; --muted:#9BA6B8; --accent:#479EFA; --border:#2D3644; }
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; padding:32px 18px 60px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px; }
+  .brand { font-weight:800; font-size:1.3rem; color:var(--accent); text-decoration:none; }
+  .lang-switch button { border:1px solid var(--border); background:var(--card); color:var(--text); padding:6px 14px; border-radius:999px; font-weight:600; cursor:pointer; margin-left:6px; }
+  .lang-switch button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:26px; margin-bottom:16px; }
+  h1 { font-size:1.75rem; margin-bottom:8px; }
+  .sub { color:var(--muted); margin-bottom:20px; }
+  h2 { font-size:1.05rem; margin:18px 0 6px; color:var(--accent); }
+  p { font-size:0.96rem; margin-bottom:10px; }
+  a.btn { display:inline-block; text-decoration:none; font-weight:600; font-size:0.92rem; padding:10px 18px; border-radius:999px; background:var(--accent); color:#fff; margin-top:8px; margin-right:8px; }
+  a.btn.sec { background:rgba(0,122,255,0.12); color:var(--accent); }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="../index.html">Trackio</a>
+    <div class="lang-switch">
+      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+      <button id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+    </div>
+  </div>
+
+  <div id="sec-en" class="card">
+    <h1>Trackio Support</h1>
+    <p class="sub">Help, FAQ, and direct developer support for Trackio on iPhone.</p>
+
+    <h2>How does offline AI work?</h2>
+    <p>Open <strong>Settings → AI Engine</strong> and download an on-device model (such as Qwen 3 4B or Qwen 2.5 1.5B). Once downloaded, Trackio organizes notes, builds living summaries, and generates briefings 100% offline with zero internet required.</p>
+
+    <h2>How do I restore my purchases or manage my subscription?</h2>
+    <p>You can restore purchases anytime inside <strong>Settings → Trackio Pro → Restore Purchases</strong>. Subscriptions are managed through your iPhone <strong>Settings → Apple ID → Subscriptions</strong>. Even if a subscription ends, all your existing jobs, notes, and attachments remain permanently readable and exportable.</p>
+
+    <h2>How do backups and iCloud sync work?</h2>
+    <p>Automatic Apple iCloud backup runs silently using your iPhone's Apple ID. You can also export a complete <code>.trackio</code> package (containing all jobs, summaries, PDFs, and photos) from <strong>Settings → iCloud &amp; Full Backup</strong>.</p>
+
+    <h2>Need help or found a bug?</h2>
+    <p>Reach out anytime and we will reply promptly.</p>
+    <a class="btn" href="https://github.com/hcansimsek-dev/hcansimsek-dev.github.io/issues/new" target="_blank" rel="noopener">Contact Support</a>
+    <a class="btn sec" href="privacy.html">Privacy Policy</a>
+  </div>
+
+  <div id="sec-tr" class="card hidden">
+    <h1>Trackio Destek</h1>
+    <p class="sub">iPhone için Trackio yardım, sık sorulan sorular ve geliştirici desteği.</p>
+
+    <h2>Çevrimdışı yapay zekâ nasıl çalışır?</h2>
+    <p><strong>Ayarlar → Yapay Zekâ Motoru</strong> ekranından cihaz içi bir model (ör. Qwen 3 4B veya Qwen 2.5 1.5B) indirmeniz yeterlidir. İndirme tamamlandığında tüm sesli not düzenleme, canlı özet ve genel brifing işlemleri %100 internetsiz telefonunuzda çalışır.</p>
+
+    <h2>Satın alımlarımı nasıl geri yüklerim veya aboneliğimi yönetirim?</h2>
+    <p><strong>Ayarlar → Trackio Pro → Satın Alımları Geri Yükle</strong> adımıyla Pro üyeliğinizi anında geri yükleyebilirsiniz. Abonelikler iPhone'unuzun <strong>Ayarlar → Apple Hesabı → Abonelikler</strong> ekranından yönetilir. Abonelik sona erse bile mevcut tüm işleriniz, notlarınız ve evraklarınız asla silinmez ve ömür boyu okunabilir kalır.</p>
+
+    <h2>iCloud ve tam yedekleme nasıl çalışır?</h2>
+    <p>Otomatik Apple iCloud yedekleme, ek giriş ekranı olmadan mevcut Apple hesabınızla arka planda sessizce çalışır. Dilerseniz <strong>Ayarlar → iCloud &amp; Tam Yedekleme</strong> üzerinden tüm PDF ve fotoğrafları içeren tek dosya (<code>.trackio</code>) yedek de alabilirsiniz.</p>
+
+    <h2>Yardıma mı ihtiyacınız var?</h2>
+    <p>Soru, öneri veya hata bildirimleriniz için bize doğrudan ulaşabilirsiniz.</p>
+    <a class="btn" href="https://github.com/hcansimsek-dev/hcansimsek-dev.github.io/issues/new" target="_blank" rel="noopener">Destek Talebi Oluştur</a>
+    <a class="btn sec" href="privacy.html">Gizlilik Politikası</a>
+  </div>
+</div>
+<script>
+function setLang(l){
+  document.getElementById('sec-en').classList.toggle('hidden', l!=='en');
+  document.getElementById('sec-tr').classList.toggle('hidden', l!=='tr');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  document.getElementById('btn-tr').classList.toggle('active', l==='tr');
+}
+if((navigator.language||'').toLowerCase().startsWith('tr')) setLang('tr');
+</script>
+</body>
+</html>
