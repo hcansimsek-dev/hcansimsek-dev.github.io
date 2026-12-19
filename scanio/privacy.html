@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scanio — Privacy Policy / Gizlilik Politikası</title>
+<style>
+  :root { --bg:#F4F6FA; --card:#FFFFFF; --text:#161922; --muted:#5E6675; --accent:#007AFF; --border:#E4E8F0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161B22; --card:#1F2630; --text:#F0F4F8; --muted:#9BA6B8; --accent:#479EFA; --border:#2D3644; }
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; padding:32px 18px 60px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px; }
+  .brand { font-weight:800; font-size:1.3rem; color:var(--accent); text-decoration:none; }
+  .lang-switch button { border:1px solid var(--border); background:var(--card); color:var(--text); padding:6px 14px; border-radius:999px; font-weight:600; cursor:pointer; margin-left:6px; }
+  .lang-switch button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:26px; }
+  h1 { font-size:1.75rem; margin-bottom:6px; }
+  .date { color:var(--muted); font-size:0.9rem; margin-bottom:22px; }
+  h2 { font-size:1.1rem; margin:20px 0 8px; color:var(--accent); }
+  p, li { color:var(--text); font-size:0.96rem; margin-bottom:8px; }
+  ul { padding-left:20px; margin-bottom:10px; }
+  a { color:var(--accent); }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="../index.html">Scanio</a>
+    <div class="lang-switch">
+      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+      <button id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+    </div>
+  </div>
+
+  <div id="sec-en" class="card">
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective Date: December 19, 2026 • Developer: Halil Can Simsek</p>
+
+    <h2>1. 100% On-Device &amp; Zero-Server Architecture</h2>
+    <p>Scanio is engineered so your scanned documents, ID cards, signatures, PDFs, and OCR text stay strictly on your iPhone. We operate zero backend servers, require no accounts, display zero ads, and perform zero analytics or cross-app tracking.</p>
+
+    <h2>2. Local Document Processing &amp; OCR</h2>
+    <ul>
+      <li><strong>Camera Scanning &amp; Filters:</strong> Edge detection, perspective correction, filters, cropping, PDF compression, PDF password encryption, and handwritten signatures are processed 100% locally on your iPhone.</li>
+      <li><strong>On-Device OCR:</strong> Text recognition and Searchable PDF generation use Apple's on-device Vision framework with zero internet upload.</li>
+      <li><strong>Face ID Private Vault:</strong> Documents you move to the Private Vault remain stored locally on your device and are protected using Apple's local biometric authentication (Face ID / Touch ID / Passcode).</li>
+    </ul>
+
+    <h2>3. Device Permissions</h2>
+    <ul>
+      <li><strong>Camera:</strong> Used solely when you scan physical documents or ID cards.</li>
+      <li><strong>Photo Library:</strong> Used solely when you import photos to convert into PDF documents.</li>
+      <li><strong>Face ID / Biometrics:</strong> Used solely locally to unlock your Private Vault when you enable Vault protection.</li>
+    </ul>
+
+    <h2>4. Subscriptions &amp; Purchases</h2>
+    <p>In-App Purchases and auto-renewable subscriptions are securely handled by Apple via StoreKit. We never receive or store your payment information. Standard Apple Terms of Use (EULA) apply: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a>.</p>
+
+    <h2>5. Contact</h2>
+    <p>For privacy inquiries or help, visit our <a href="support.html">Support Page</a> or reach us via <a href="https://github.com/hcansimsek-dev/hcansimsek-dev.github.io/issues" target="_blank" rel="noopener">GitHub Support</a>.</p>
+  </div>
+
+  <div id="sec-tr" class="card hidden">
+    <h1>Gizlilik Politikası</h1>
+    <p class="date">Yürürlük Tarihi: 19 Aralık 2026 • Geliştirici: Halil Can Şimşek</p>
+
+    <h2>1. %100 Cihaz İçi ve Sıfır Sunucu Mimarisi</h2>
+    <p>Scanio; taradığınız evrakların, kimliklerin, imzalarınızın, PDF belgelerinizin ve OCR metinlerinin yalnızca iPhone'unuzda kalması için tasarlanmıştır. Harici bir sunucumuz yoktur; hesap açmanız gerekmez, reklam gösterilmez ve kullanıcı takibi (tracking) yapılmaz.</p>
+
+    <h2>2. Yerel Evrak İşleme ve OCR</h2>
+    <ul>
+      <li><strong>Tarama ve Düzenleme:</strong> Kenar algılama, filtreler, kırpma, PDF boyut küçültme, PDF şifreleme ve dijital imza ekleme işlemlerinin tamamı %100 cihaz içinde gerçekleşir.</li>
+      <li><strong>Cihaz İçi OCR:</strong> Metin tanıma ve Aranabilir PDF oluşturma işlemleri Apple'ın cihaz içi Vision altyapısını kullanır; hiçbir belge internete yüklenmez.</li>
+      <li><strong>Face ID Gizli Kasa:</strong> Gizli Kasa'ya taşıdığınız evraklar cihazınızda kalır ve yalnızca yerel Face ID / Touch ID / Parola doğrulamasıyla açılır.</li>
+    </ul>
+
+    <h2>3. Cihaz İzinleri</h2>
+    <ul>
+      <li><strong>Kamera:</strong> Yalnızca belge veya kimlik tararken kullanılır.</li>
+      <li><strong>Fotoğraflar:</strong> Yalnızca PDF'e dönüştürmek için galeriden fotoğraf seçtiğinizde kullanılır.</li>
+      <li><strong>Face ID:</strong> Yalnızca Gizli Kasa kilidini açmak için cihaz içinde kullanılır.</li>
+    </ul>
+
+    <h2>4. Abonelikler ve Satın Alımlar</h2>
+    <p>Uygulama içi satın alımlar ve otomatik yenilenen abonelikler Apple StoreKit üzerinden güvenle işlenir; ödeme bilgilerinizi görmeyiz veya saklamayız. Apple Standart Kullanım Koşulları geçerlidir: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standart EULA</a>.</p>
+
+    <h2>5. İletişim</h2>
+    <p>Gizlilik veya destek talepleriniz için <a href="support.html">Destek Sayfamızı</a> ziyaret edebilir veya <a href="https://github.com/hcansimsek-dev/hcansimsek-dev.github.io/issues" target="_blank" rel="noopener">GitHub Destek</a> üzerinden bize ulaşabilirsiniz.</p>
+  </div>
+</div>
+<script>
+function setLang(l){
+  document.getElementById('sec-en').classList.toggle('hidden', l!=='en');
+  document.getElementById('sec-tr').classList.toggle('hidden', l!=='tr');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  document.getElementById('btn-tr').classList.toggle('active', l==='tr');
+}
+if((navigator.language||'').toLowerCase().startsWith('tr')) setLang('tr');
+</script>
+</body>
+</html>

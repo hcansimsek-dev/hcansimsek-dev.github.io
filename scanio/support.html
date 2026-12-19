@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scanio — Support / Destek</title>
+<style>
+  :root { --bg:#F4F6FA; --card:#FFFFFF; --text:#161922; --muted:#5E6675; --accent:#007AFF; --border:#E4E8F0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161B22; --card:#1F2630; --text:#F0F4F8; --muted:#9BA6B8; --accent:#479EFA; --border:#2D3644; }
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; padding:32px 18px 60px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px; }
+  .brand { font-weight:800; font-size:1.3rem; color:var(--accent); text-decoration:none; }
+  .lang-switch button { border:1px solid var(--border); background:var(--card); color:var(--text); padding:6px 14px; border-radius:999px; font-weight:600; cursor:pointer; margin-left:6px; }
+  .lang-switch button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:26px; margin-bottom:16px; }
+  h1 { font-size:1.75rem; margin-bottom:8px; }
+  .sub { color:var(--muted); margin-bottom:20px; }
+  h2 { font-size:1.05rem; margin:18px 0 6px; color:var(--accent); }
+  p { font-size:0.96rem; margin-bottom:10px; }
+  a.btn { display:inline-block; text-decoration:none; font-weight:600; font-size:0.92rem; padding:10px 18px; border-radius:999px; background:var(--accent); color:#fff; margin-top:8px; margin-right:8px; }
+  a.btn.sec { background:rgba(0,122,255,0.12); color:var(--accent); }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="../index.html">Scanio</a>
+    <div class="lang-switch">
+      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+      <button id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+    </div>
+  </div>
+
+  <div id="sec-en" class="card">
+    <h1>Scanio Support</h1>
+    <p class="sub">Help, FAQ, and direct developer support for Scanio PDF Scanner on iPhone.</p>
+
+    <h2>Are my documents uploaded to any server?</h2>
+    <p>Never. Scanio runs 100% locally on your iPhone. All scanning, filters, OCR text recognition, signatures, PDF compression, and password encryption happen completely offline on your device.</p>
+
+    <h2>How do I shrink a PDF for email or portals?</h2>
+    <p>Tap <strong>Share</strong> on any document and choose <strong>Compact PDF (Small MB)</strong>. Scanio automatically optimizes page resolution and compression to produce crisp, tiny files ideal for email or government portals.</p>
+
+    <h2>How do I sign or password-protect a PDF?</h2>
+    <p>Open any scanned document and tap <strong>Sign</strong> in the toolbar to draw or reuse your saved signature directly on the page. When sharing, choose <strong>Password-Protected PDF</strong> to lock the file before sending.</p>
+
+    <h2>How do I restore purchases or manage my subscription?</h2>
+    <p>Open <strong>Settings → Scanio Pro → Restore Purchases</strong> anytime. Subscriptions can be managed or canceled in iPhone <strong>Settings → Apple ID → Subscriptions</strong>. Your scanned documents always stay safe and accessible on your device.</p>
+
+    <h2>Need help or found a bug?</h2>
+    <p>Reach out anytime and we will reply promptly.</p>
+    <a class="btn" href="https://github.com/hcansimsek-dev/hcansimsek-dev.github.io/issues/new" target="_blank" rel="noopener">Contact Support</a>
+    <a class="btn sec" href="privacy.html">Privacy Policy</a>
+  </div>
+
+  <div id="sec-tr" class="card hidden">
+    <h1>Scanio Destek</h1>
+    <p class="sub">iPhone için Scanio Belge Tarayıcı yardım, sık sorulan sorular ve geliştirici desteği.</p>
+
+    <h2>Taradığım evraklar herhangi bir sunucuya yükleniyor mu?</h2>
+    <p>Asla. Scanio %100 iPhone'unuzun içinde çalışır. Tüm tarama, filtreleme, OCR metin okuma, dijital imza, PDF sıkıştırma ve PDF şifreleme işlemleri tamamen çevrimdışı olarak cihazınızda gerçekleşir.</p>
+
+    <h2>PDF boyutunu e-Devlet veya e-posta için nasıl küçültürüm?</h2>
+    <p>Herhangi bir belgede <strong>Paylaş</strong> menüsüne dokunup <strong>Küçük Boyutlu PDF (Sıkıştırılmış)</strong> seçeneğini seçin. Scanio okunaklılığı koruyarak dosya boyutunu anında düşürür.</p>
+
+    <h2>Belgeye nasıl imza atarım veya PDF'i şifrelerim?</h2>
+    <p>Belge ekranındaki araç çubuğundan <strong>İmza</strong> butonuna basıp imzanızı çizin ve sayfa üzerinde dilediğiniz yere yerleştirin. Paylaşırken <strong>Şifreli PDF</strong> seçerek belgeye parola koyabilirsiniz.</p>
+
+    <h2>Satın alımlarımı nasıl geri yüklerim veya aboneliğimi yönetirim?</h2>
+    <p><strong>Ayarlar → Scanio Pro → Satın Alımları Geri Yükle</strong> adımıyla üyeliğinizi anında geri yükleyebilirsiniz. Abonelikler iPhone <strong>Ayarlar → Apple Hesabı → Abonelikler</strong> ekranından yönetilir. Taranan tüm belgeleriniz her zaman cihazınızda güvende kalır.</p>
+
+    <h2>Yardıma mı ihtiyacınız var?</h2>
+    <p>Soru, öneri veya hata bildirimleriniz için bize doğrudan ulaşabilirsiniz.</p>
+    <a class="btn" href="https://github.com/hcansimsek-dev/hcansimsek-dev.github.io/issues/new" target="_blank" rel="noopener">Destek Talebi Oluştur</a>
+    <a class="btn sec" href="privacy.html">Gizlilik Politikası</a>
+  </div>
+</div>
+<script>
+function setLang(l){
+  document.getElementById('sec-en').classList.toggle('hidden', l!=='en');
+  document.getElementById('sec-tr').classList.toggle('hidden', l!=='tr');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  document.getElementById('btn-tr').classList.toggle('active', l==='tr');
+}
+if((navigator.language||'').toLowerCase().startsWith('tr')) setLang('tr');
+</script>
+</body>
+</html>
