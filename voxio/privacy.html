@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voxio — Privacy Policy / Gizlilik Politikası</title>
+<style>
+  :root { --bg:#F4F6FA; --card:#FFFFFF; --text:#161922; --muted:#5E6675; --accent:#4F46E5; --border:#E4E8F0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161B22; --card:#1F2630; --text:#F0F4F8; --muted:#9BA6B8; --accent:#818CF8; --border:#2D3644; }
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; padding:32px 18px 60px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px; }
+  .brand { font-weight:800; font-size:1.3rem; color:var(--accent); text-decoration:none; }
+  .lang-switch button { border:1px solid var(--border); background:var(--card); color:var(--text); padding:6px 14px; border-radius:999px; font-weight:600; cursor:pointer; margin-left:6px; }
+  .lang-switch button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:26px; }
+  h1 { font-size:1.75rem; margin-bottom:6px; }
+  .date { color:var(--muted); font-size:0.9rem; margin-bottom:22px; }
+  h2 { font-size:1.1rem; margin:20px 0 8px; color:var(--accent); }
+  p, li { color:var(--text); font-size:0.96rem; margin-bottom:8px; }
+  ul { padding-left:20px; margin-bottom:10px; }
+  a { color:var(--accent); }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="../index.html">Voxio</a>
+    <div class="lang-switch">
+      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+      <button id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+    </div>
+  </div>
+
+  <div id="sec-en" class="card">
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective Date: December 21, 2026 • Developer: Halil Can Simsek</p>
+
+    <h2>1. 100% On-Device &amp; Zero-Server Architecture</h2>
+    <p>Voxio is designed so that your voice recordings, imported audio files, transcripts, and exported documents stay strictly on your iPhone. We operate zero backend servers, require no user accounts, show zero ads, and perform zero analytics or tracking.</p>
+
+    <h2>2. Offline Speech-to-Text (Whisper CoreML)</h2>
+    <ul>
+      <li><strong>One-Time Model Download:</strong> When you choose an offline Whisper speech model inside Settings, the open-source model weights are downloaded once to your device storage.</li>
+      <li><strong>Zero Audio Upload:</strong> All transcription — including multilingual mixed-language meetings — runs 100% locally on your iPhone's Apple Neural Engine, even in Airplane Mode. Your audio never leaves your phone.</li>
+    </ul>
+
+    <h2>3. Device Permissions</h2>
+    <ul>
+      <li><strong>Microphone:</strong> Used strictly while you actively record a voice note.</li>
+      <li><strong>Face ID / Biometrics:</strong> Used solely locally if you lock individual notes or protect your Private Archive with Face ID.</li>
+    </ul>
+
+    <h2>4. Subscriptions &amp; Purchases</h2>
+    <p>In-App Purchases and auto-renewable subscriptions are processed securely by Apple via StoreKit. We never receive or store your payment information. Standard Apple Terms of Use (EULA) apply: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a>.</p>
+
+    <h2>5. Contact</h2>
+    <p>For privacy questions or support requests, visit our <a href="support.html">Support Page</a> or reach us via <a href="https://github.com/hcansimsek-dev/hcansimsek-dev.github.io/issues" target="_blank" rel="noopener">GitHub Support</a>.</p>
+  </div>
+
+  <div id="sec-tr" class="card hidden">
+    <h1>Gizlilik Politikası</h1>
+    <p class="date">Yürürlük Tarihi: 21 Aralık 2026 • Geliştirici: Halil Can Şimşek</p>
+
+    <h2>1. %100 Cihaz İçi ve Sıfır Sunucu Mimarisi</h2>
+    <p>Voxio; ses kayıtlarınızın, içe aktardığınız ses dosyalarının, yazıya dökülen metinlerin ve dışa aktardığınız belgelerin yalnızca iPhone'unuzda kalması için tasarlanmıştır. Harici sunucumuz yoktur; hesap açmanız gerekmez, reklam gösterilmez ve kullanıcı takibi (tracking) yapılmaz.</p>
+
+    <h2>2. Çevrimdışı Konuşmadan Metne (Whisper CoreML)</h2>
+    <ul>
+      <li><strong>Tek Seferlik Model İndirme:</strong> Ayarlar'dan seçtiğiniz çevrimdışı ses modeli telefonunuza yalnızca bir kez indirilir.</li>
+      <li><strong>Sıfır Ses Yüklemesi:</strong> Çoklu dil (karışık toplantı) modu dâhil tüm yazıya çevirme işlemleri uçak modunda bile %100 iPhone'unuzda çalışır; sesiniz asla internete gönderilmez.</li>
+    </ul>
+
+    <h2>3. Cihaz İzinleri</h2>
+    <ul>
+      <li><strong>Mikrofon:</strong> Yalnızca siz aktif olarak ses kaydı başlatıp kaydettiğiniz sırada kullanılır.</li>
+      <li><strong>Face ID:</strong> Yalnızca özel notları veya Gizli Arşiv'i Face ID ile korumayı seçtiğinizde cihaz içi doğrulama için kullanılır.</li>
+    </ul>
+
+    <h2>4. Abonelikler ve Satın Alımlar</h2>
+    <p>Uygulama içi satın alımlar ve otomatik yenilenen abonelikler Apple StoreKit üzerinden güvenle işlenir; ödeme bilgilerinizi görmeyiz veya saklamayız. Apple Standart Kullanım Koşulları geçerlidir: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standart EULA</a>.</p>
+
+    <h2>5. İletişim</h2>
+    <p>Gizlilik veya destek talepleriniz için <a href="support.html">Destek Sayfamızı</a> ziyaret edebilir veya <a href="https://github.com/hcansimsek-dev/hcansimsek-dev.github.io/issues" target="_blank" rel="noopener">GitHub Destek</a> üzerinden ulaşabilirsiniz.</p>
+  </div>
+</div>
+<script>
+function setLang(l){
+  document.getElementById('sec-en').classList.toggle('hidden', l!=='en');
+  document.getElementById('sec-tr').classList.toggle('hidden', l!=='tr');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  document.getElementById('btn-tr').classList.toggle('active', l==='tr');
+}
+if((navigator.language||'').toLowerCase().startsWith('tr')) setLang('tr');
+</script>
+</body>
+</html>
